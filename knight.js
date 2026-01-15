@@ -65,7 +65,13 @@ function knightMoves(start, end) {
     ans = ans.parent;
   }
 
-  return final.reverse();
-}
+  final.reverse();
 
-console.log(knightMoves([0, 0], [7, 7]));
+  console.log(`> knightMoves([${start}],[${end}])`);
+  console.log(`=> You made it in ${final.length} moves! Here's your path:`);
+  for (let i = 0; i < final.length; i++) {
+    console.log(final[i]);
+  }
+
+  return;
+}
